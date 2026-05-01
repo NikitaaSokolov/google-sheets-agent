@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+oauth_token.json
+oauth_client.json
+service_account.json
+Vipiski/
+.claude/
+CLAUDE.md
